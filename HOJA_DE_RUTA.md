@@ -4,6 +4,16 @@ Plan acordado el 9/12/2026 para cuando se decida cobrar por Xiro Celador (marca 
 Ahora la app es gratis y está publicada con GitHub Pages desde un repositorio público.
 **No se empieza ninguna fase sin el «vale» del dueño.**
 
+## Dónde estamos (9/12/2026)
+
+- **Fase actual:** ninguna empezada. La app es gratis y se usa para estudiar.
+- **Siguiente paso:** fase 0 (probar con compañeros y compañeras).
+- **Decidido:** empezar cobrando con bonos prepago por días (transferencia o Bizum) y códigos de un solo uso;
+  pasarela de pago solo si se superan unos 30–50 clientes. El repositorio pasa a privado en la fase 1, no antes.
+- **Pendiente en la app (no depende de cobrar):** cuando salga la plantilla definitiva del examen de celador del
+  Sergas del 14/11/2026, añadir ese examen junto con el de INGESA 2026 y la Ley 3/2026 de salud de Galicia.
+  La revisión mensual avisa.
+
 ## Lo que ya está claro
 
 - **El contenido es propio.** Las preguntas y el temario se hicieron a partir de exámenes oficiales y de las

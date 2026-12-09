@@ -44,6 +44,15 @@ Alternativa: GitHub Pro (unos 4 $/mes), que mantiene la dirección actual.
 
 ## Fase 3 · Cobro
 
+**Para empezar (pocos clientes): cobro manual, sin pasarela.**
+- Transferencia mensual, o Bizum para comercios del banco: el Bizum de particular no está pensado para cobrar a
+  clientes. Otra opción es la domiciliación (recibo SEPA), con autorización firmada y comisión del banco por recibo.
+- Sin comisiones, pero todo es a mano: comprobar los pagos, hacer una factura por cada uno y declarar el IVA cada
+  trimestre (modelo 303, normalmente con la gestoría). Con transferencia, más gente se olvida de pagar.
+- En la app: una pantalla solo para el dueño donde marcar «pagado hasta el día X» para cada usuario. Al llegar esa
+  fecha, la app pide renovar y bloquea la parte de pago.
+
+**Al crecer (a partir de unos 30–50 clientes): pasarela de pago.**
 - Plataforma recomendada: **Lemon Squeezy** o **Paddle**. Hacen de vendedor oficial, gestionan el IVA de cada
   venta y emiten las facturas al cliente. Comisión de alrededor del 5 % más unos céntimos por venta (comprobar
   la tarifa actual). Stripe es más barato, pero el IVA y las facturas serían cosa nuestra.

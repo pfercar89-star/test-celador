@@ -74,3 +74,7 @@ Si llevas más de 14 días sin guardar una copia, la pantalla de inicio te lo re
 ## Revisión mensual
 
 El día 1 de cada mes se revisa si hay cambios: convocatoria nueva, normas modificadas, exámenes oficiales nuevos publicados. Nada se cambia en la app sin preguntar antes.
+
+## Planes
+
+La ruta para convertirla en una app de pago está en [HOJA_DE_RUTA.md](HOJA_DE_RUTA.md).

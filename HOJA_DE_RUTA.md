@@ -49,8 +49,13 @@ Alternativa: GitHub Pro (unos 4 $/mes), que mantiene la dirección actual.
   clientes. Otra opción es la domiciliación (recibo SEPA), con autorización firmada y comisión del banco por recibo.
 - Sin comisiones, pero todo es a mano: comprobar los pagos, hacer una factura por cada uno y declarar el IVA cada
   trimestre (modelo 303, normalmente con la gestoría). Con transferencia, más gente se olvida de pagar.
-- En la app: una pantalla solo para el dueño donde marcar «pagado hasta el día X» para cada usuario. Al llegar esa
-  fecha, la app pide renovar y bloquea la parte de pago.
+- **Acceso por días (bono prepago), elegido el 9/12/2026:** se paga por adelantado y se dan días. Ejemplo: 3 € = 30
+  días, 6 € = 60 días. Idea de precios: 30 días 4 €, 90 días 10 €, «hasta el examen» 25 €. Se decide tras la fase 0.
+  - Pantalla solo para el dueño con botones «+30 días», «+60 días»… por usuario.
+  - Mejor aún, **códigos de un solo uso** (p. ej. `XC30-7K2P`): el dueño los genera, los manda por WhatsApp al
+    cobrar y el usuario los canjea en la app.
+  - La app muestra hasta cuándo dura el acceso, avisa unos días antes y bloquea la parte de pago al caducar. No hay
+    que perseguir a nadie: solo comprobar que el pago llegó antes de dar los días o el código.
 
 **Al crecer (a partir de unos 30–50 clientes): pasarela de pago.**
 - Plataforma recomendada: **Lemon Squeezy** o **Paddle**. Hacen de vendedor oficial, gestionan el IVA de cada

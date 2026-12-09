@@ -784,7 +784,7 @@ function mostrarNotas() {
 
 // Copia las notas como texto para pegarlas en un chat o un correo
 function copiarNotas() {
-  const texto = "MIS NOTAS · Test Celador Sergas\n\n" + notasFiltradas().map(function (n, i) {
+  const texto = "MIS NOTAS · Xiro Celador\n\n" + notasFiltradas().map(function (n, i) {
     return (i + 1) + ". [" + TIPOS_NOTA[n.tipo].replace(/^\S+ /, "") + "] " + n.tema + (n.origen ? " · " + n.origen : "") + "\n" +
       "Pregunta: " + n.enunciado + "\n" +
       "Respuesta de la app: " + n.correcta + "\n" +

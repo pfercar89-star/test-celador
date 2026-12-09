@@ -1,6 +1,6 @@
-# Test Celador Sergas
+# Xiro Celador
 
-App web sencilla para practicar tests de la oposición de celador del Sergas.
+App de la marca Xiro Dixital. App web sencilla para practicar tests de la oposición de celador del Sergas.
 
 ## Archivos
 

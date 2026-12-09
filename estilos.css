@@ -5,7 +5,7 @@
 body {
   margin: 0;
   font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-  background: #f2f5f9;
+  background: #F4F6F9;
   color: #1d2733;
   line-height: 1.5;
 }
@@ -16,7 +16,23 @@ main {
   padding: 16px;      /* margen a los lados en el móvil */
 }
 
-h1 { font-size: 1.5rem; color: #0b5cab; }
+/* Cabecera con el logo: azul de Xiro Dixital */
+.cabecera { background: #1F3A5F; color: #fff; }
+.cabecera-dentro {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 14px 16px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.cabecera img { flex: none; border-radius: 10px; }
+.cabecera h1 { font-size: 1.35rem; margin: 0; line-height: 1.2; letter-spacing: 0.01em; }
+.submarca { margin: 2px 0 0; font-size: 0.85rem; color: #D6DFEA; }
+.submarca span { color: #F5B27A; font-weight: 600; }
+
+/* Títulos de las tarjetas con el detalle naranja de la marca */
+.tarjeta > h2:first-child { border-left: 4px solid #E8833A; padding-left: 10px; }
 h2 { font-size: 1.2rem; }
 
 label { display: block; font-weight: 600; margin-bottom: 6px; }
@@ -33,11 +49,11 @@ select { border: 1px solid #b8c4d2; background: #fff; }
 
 button {
   border: none;
-  background: #0b5cab;
+  background: #1F3A5F;
   color: #fff;
   cursor: pointer;
 }
-button.secundario { background: #fff; color: #0b5cab; border: 2px solid #0b5cab; }
+button.secundario { background: #fff; color: #1F3A5F; border: 2px solid #1F3A5F; }
 button.peligro { background: #fff; color: #b3261e; border: 2px solid #b3261e; }
 button:disabled { opacity: 0.5; cursor: default; }
 
@@ -50,7 +66,7 @@ button:disabled { opacity: 0.5; cursor: default; }
 }
 .opcion.acierto { background: #d4f0d9; border-color: #2e7d32; color: #1b4d20; font-weight: 600; }
 .opcion.error-opcion { background: #fbd9d6; border-color: #b3261e; color: #7a1a14; font-weight: 600; }
-.opcion.elegida { background: #dce9f9; border-color: #0b5cab; font-weight: 600; } /* modo examen: marcada, sin corregir */
+.opcion.elegida { background: #E8EEF5; border-color: #1F3A5F; font-weight: 600; } /* modo examen: marcada, sin corregir */
 .opcion:disabled { opacity: 1; }
 
 /* Mensaje de acierto o fallo */
@@ -84,7 +100,7 @@ button:disabled { opacity: 0.5; cursor: default; }
 /* Resultado del examen */
 .resumen { background: #fff; border-radius: 10px; padding: 12px; margin-bottom: 16px; }
 .resumen p { margin: 4px 0; }
-.nota { font-size: 1.6rem; font-weight: 700; color: #0b5cab; }
+.nota { font-size: 1.6rem; font-weight: 700; color: #1F3A5F; }
 
 /* Revisión de preguntas falladas o en blanco al final del examen */
 .revision-item { background: #fff; border-radius: 10px; padding: 12px; margin-bottom: 12px; }
@@ -110,7 +126,7 @@ td.numero, th.numero { text-align: right; white-space: nowrap; }
 button.enlace {
   width: auto;
   background: none;
-  color: #0b5cab;
+  color: #1F3A5F;
   padding: 8px 0;
   margin-bottom: 0;
   font-weight: 600;
@@ -133,7 +149,7 @@ button.enlace {
   border: 1px solid #dbe2ea;
 }
 .tema-item span { display: block; }
-.tema-item .numero-tema { font-size: 0.8rem; font-weight: 700; color: #0b5cab; }
+.tema-item .numero-tema { font-size: 0.8rem; font-weight: 700; color: #1F3A5F; }
 .tema-item .titulo-tema { font-weight: 600; margin: 2px 0; }
 .tema-item .info-tema { font-size: 0.85rem; color: #5a6878; }
 
@@ -148,7 +164,7 @@ button.enlace {
 }
 .lectura h3 {
   font-size: 1.15rem;
-  color: #0b5cab;
+  color: #1F3A5F;
   margin: 24px 0 8px;
   padding-top: 12px;
   border-top: 1px solid #e0e6ee;
@@ -164,7 +180,7 @@ button.enlace {
   margin: 12px 0;
   padding: 10px 12px;
   background: #eef4fb;
-  border-left: 4px solid #0b5cab;
+  border-left: 4px solid #1F3A5F;
   border-radius: 8px;
 }
 
@@ -200,7 +216,7 @@ button.enlace {
   white-space: nowrap;
 }
 .estado-comprobado { background: #d4f0d9; color: #1b4d20; }
-.estado-probable { background: #dce9f9; color: #0b4a8a; }
+.estado-probable { background: #E8EEF5; color: #0b4a8a; }
 .estado-dudoso { background: #fde7c4; color: #7a4a00; }
 .estado-norma { background: #fbd9d6; color: #7a1a14; }
 
@@ -216,7 +232,7 @@ button.enlace {
 .fuentes { font-size: 0.85rem; color: #5a6878; margin: 8px 0; }
 .fuentes ul { padding-left: 1.2em; margin: 4px 0; }
 .fuentes li { margin: 4px 0; overflow-wrap: anywhere; }
-.fuentes a { color: #0b5cab; }
+.fuentes a { color: #1F3A5F; }
 
 /* ---------- Progreso y copia de seguridad ---------- */
 
@@ -226,7 +242,7 @@ button.enlace {
 
 /* Barra de progreso */
 .barra { background: #e0e6ee; border-radius: 999px; height: 10px; overflow: hidden; margin: 4px 0 10px; }
-.barra span { display: block; height: 100%; background: #0b5cab; }
+.barra span { display: block; height: 100%; background: #1F3A5F; }
 
 /* Botón de un tema flojo */
 .tema-flojo { display: block; text-align: left; background: #fff4f3; color: #7a1a14; border: 1px solid #f3c0bb; }
